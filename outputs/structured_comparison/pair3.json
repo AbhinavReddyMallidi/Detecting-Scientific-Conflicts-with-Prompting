@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "The central disagreement between the papers is whether ImageNet-trained CNNs are biased towards texture or not.",
+    "conflict_type": "definition_scope_mismatch",
+    "explanation": "The two papers use different definitions and scopes for the term 'texture bias'. Paper A argues that CNNs are biased towards texture, while Paper B argues that they are not. This disagreement is due to the different experimental setups and data sets used in each study."
+}

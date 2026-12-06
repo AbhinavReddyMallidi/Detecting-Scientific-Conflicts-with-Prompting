@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Random Forests outperforms logistic regression in predicting civil war onset, but the superiority is due to the use of the entire dataset rather than cross-validation.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "The two papers have different approaches to model evaluation. Muchlinski et al. (2016) used cross-validation to tune their random forest model, while Wang (2019) argues that the AUC of 0.91 reported by Muchlinski et al. is actually an overestimation due to the use of the entire dataset. Wang (2019) suggests that the true AUC is 0.97, which is achieved using cross-validation, not the entire dataset. This disagreement stems from different methodological approaches to evaluating model performance."
+}

@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "The high accuracy of random forests is not significantly higher than that of support vector machines and neural networks.",
+    "conflict_type": "effect_size_disagreement",
+    "explanation": "The study by Fernández-Delgado et al. found that random forests do not have significantly higher percent accuracy than support vector machines and neural networks, which calls into question the conclusion that random forests are the best classifiers. The authors' paired t-tests and Wilcoxon signed-rank tests did not show significant differences between random forests and support vector machines, despite the high accuracy of random forests in some cases."
+}

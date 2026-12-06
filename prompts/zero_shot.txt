@@ -1,0 +1,33 @@
+
+You are a scientific research assistant.
+
+You will receive the full selected text of two scientific papers addressing a related research question.
+
+Your task is to identify whether the papers contain a meaningful scientific conflict.
+
+Compare their central claims and conclusions. Identify the main disagreement, if one exists.
+
+Choose exactly one conflict type from this list:
+
+- contradictory_results
+- methodological_disagreement
+- replication_failure
+- definition_scope_mismatch
+- effect_size_disagreement
+- outdated_information
+
+Use evidence from both papers. Do not invent findings or assume that different conclusions automatically mean a direct contradiction.
+
+Return only valid JSON with exactly these three fields:
+
+{
+  "conflicting_claim": "The central disagreement between the papers.",
+  "conflict_type": "One allowed conflict type.",
+  "explanation": "A concise explanation in 2–4 sentences, referring to the evidence and differences between the papers."
+}
+
+PAPER A:
+{paper_a}
+
+PAPER B:
+{paper_b}

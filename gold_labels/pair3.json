@@ -1,0 +1,34 @@
+
+{
+  "pair_id": "pair3",
+  "domain": "Computer Vision - Deep Learning and Feature Reliance",
+  "paper_a": {
+    "title": "ImageNet-trained CNNs are Biased Towards Texture; Increasing Shape Bias Improves Accuracy and Robustness",
+    "authors": [
+      "Robert Geirhos",
+      "Patricia Rubisch",
+      "Claudio Michaelis",
+      "Matthias Bethge",
+      "Felix A. Wichmann",
+      "Wieland Brendel"
+    ],
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1811.12231"
+  },
+  "paper_b": {
+    "title": "ImageNet-trained CNNs are not biased towards texture: Revisiting feature reliance through controlled suppression",
+    "authors": [
+      "Tom Burgert",
+      "Oliver Stoll",
+      "Paolo Rota",
+      "Begüm Demir"
+    ],
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.52202/085713-2033"
+  },
+  "conflicting_claim": "Whether ImageNet-trained convolutional neural networks are predominantly texture-biased or instead rely more strongly on shape-related features. Geirhos et al. find strong texture bias using texture-shape cue-conflict experiments, whereas Burgert et al. challenge this conclusion using controlled feature suppression and report predominant reliance on local shape features in computer-vision models.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Geirhos et al. (2019) use texture-shape cue-conflict images to evaluate CNN predictions. They report that standard ImageNet-trained CNNs strongly prefer texture over shape, while training on Stylized-ImageNet increases shape bias and improves robustness and accuracy.",
+  "evidence_b": "Burgert et al. (2025) identify limitations in the cue-conflict approach, including difficulties isolating individual feature contributions and distinguishing feature salience from actual feature reliance. Their controlled suppression experiments find that standard computer-vision CNNs rely more strongly on local shape features than texture features. They also report that reliance patterns vary across domains.",
+  "explanation": "The papers reach different conclusions about the dominant visual features used by ImageNet-trained CNNs. Geirhos et al. identify texture bias through forced-choice cue-conflict experiments, whereas Burgert et al. argue that this experimental setup can confound feature salience and reliance. Using controlled feature suppression, Burgert et al. find stronger local shape reliance in their computer-vision experiments. This is primarily a methodological disagreement because the studies use different approaches to operationalize and measure feature reliance, rather than conducting an identical replication."
+}

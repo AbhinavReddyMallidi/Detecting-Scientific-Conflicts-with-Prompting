@@ -1,0 +1,32 @@
+
+{
+  "pair_id": "pair1",
+  "domain": "Machine Learning - Classification Algorithms",
+  "paper_a": {
+    "title": "Do We Need Hundreds of Classifiers to Solve Real World Classification Problems?",
+    "authors": [
+      "Manuel Fernández-Delgado",
+      "Eva Cernadas",
+      "Senén Barro",
+      "Dinani Amorim"
+    ],
+    "year": 2014,
+    "doi_or_url": "https://doi.org/10.5555/2627435.2697065"
+  },
+  "paper_b": {
+    "title": "Are Random Forests Truly the Best Classifiers?",
+    "authors": [
+      "Michael Wainberg",
+      "Babak Alipanahi",
+      "Brendan J. Frey"
+    ],
+    "year": 2016,
+    "doi_or_url": "https://www.jmlr.org/papers/v17/15-374.html"
+  },
+  "conflicting_claim": "Whether the benchmarking evidence is sufficient to conclude that Random Forest is the best classifier family for real-world classification problems. Fernández-Delgado et al. identify Random Forest as the best-performing family across their evaluated datasets, whereas Wainberg et al. challenge the evaluation methodology and argue that the results do not establish its general superiority over competing classifier families.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Fernández-Delgado et al. evaluate 179 classifiers on 121 datasets and report that Random Forest is the best classifier family overall. Their abstract also acknowledges that the performance difference between the best Random Forest and the second-best SVM is not statistically significant.",
+  "evidence_b": "Wainberg et al. identify methodological problems in the original benchmarking procedure, including concerns about separating model selection from evaluation and excluding classifier trials that produced errors. Their reanalysis and statistical comparisons challenge the interpretation that Random Forest is demonstrably superior to other classifier families.",
+  "explanation": "The papers disagree mainly about the strength and reliability of the evidence supporting Random Forest's overall ranking. The 2014 study reports Random Forest as the best-performing family across its benchmark, while the 2016 critique argues that methodological weaknesses and statistical interpretation limit this conclusion. This is primarily a methodological disagreement rather than a simple contradiction in which one paper proves Random Forest is better and the other proves it is worse."
+}
+

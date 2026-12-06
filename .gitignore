@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Windows and editor files
+desktop.ini
+Thumbs.db
+.Rhistory
+.vscode/
+
+# Generated intermediate files
+extracted_text/
+cleaned_text/
+
+# Temporary files
+*.tmp
+
+# Source PDFs and extracted paper text
+papers/
+experiment_inputs/

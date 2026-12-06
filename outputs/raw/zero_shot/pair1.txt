@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The best random forest classifiers are not significantly better than the best support vector machines and neural networks.",
+  "conflict_type": "effect_size_disagreement",
+  "explanation": "The study by Fernández-Delgado et al. (2014) claimed that random forests are the best family of classifiers, supported by their results showing that random forests outperform support vector machines and neural networks. However, the study by Wainberg et al. (2016) found that the differences in accuracy between the top random forest classifier (parRF t) and the top support vector machine (svm C) are not statistically significant, challenging the conclusion that random forests are the best classifiers."
+}

@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "CNNs are not inherently biased towards texture, but instead exhibit a pronounced sensitivity to local shape features.",
+    "conflict_type": "definition_scope_mismatch",
+    "explanation": "PAPER A defines texture bias as CNNs favoring texture over shape, while PAPER B defines it as CNNs relying on local shape features. This mismatch in definition leads to a perceived conflict between the two papers."
+}

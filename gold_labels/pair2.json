@@ -1,0 +1,29 @@
+
+{
+  "pair_id": "pair2",
+  "domain": "Political Science - Civil War Prediction",
+  "paper_a": {
+    "title": "Comparing Random Forest with Logistic Regression for Predicting Class-Imbalanced Civil War Onset Data",
+    "authors": [
+      "David Muchlinski",
+      "David Siroky",
+      "Jingrui He",
+      "Matthew Kocher"
+    ],
+    "year": 2016,
+    "doi_or_url": "https://doi.org/10.1093/pan/mpv024"
+  },
+  "paper_b": {
+    "title": "Comparing Random Forest with Logistic Regression for Predicting Class-Imbalanced Civil War Onset Data: A Comment",
+    "authors": [
+      "Yu Wang"
+    ],
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.1017/pan.2018.40"
+  },
+  "conflicting_claim": "Whether the reported predictive performance of Random Forest in the original civil-war onset study is reliably established by its evaluation procedures. Muchlinski et al. report that Random Forest substantially outperforms logistic regression, whereas Wang argues that some reported performance results and interpretations are based on models trained using the full dataset rather than appropriate cross-validated predictions.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Muchlinski et al. compare Random Forest with three logistic regression approaches and report substantially better predictive performance for Random Forest, including a cross-validation AUC of approximately 0.91 compared with lower AUC values for the logistic regression models. They describe using ten-fold cross-validation for parameter tuning.",
+  "evidence_b": "Wang (2019) argues that Muchlinski et al. used models trained on the entire dataset for certain performance presentations instead of using the corresponding cross-validated models. Wang reports that the full-data Random Forest curve suggests an AUC around 0.97, rather than the reported cross-validation AUC of 0.91, and presents corrected cross-validation comparisons. He also reports stronger results from boosting methods.",
+  "explanation": "The disagreement concerns the reliability and interpretation of the predictive performance evaluation. Muchlinski et al. conclude that Random Forest substantially improves civil-war onset prediction over logistic regression, while Wang argues that some reported figures use full-dataset models and therefore do not represent the cross-validated performance claimed. This is a methodological disagreement, not a simple finding that Random Forest performs worse than logistic regression."
+}
